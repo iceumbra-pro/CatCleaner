@@ -64,7 +64,7 @@ CatCleaner работает на **новом нативном движке гл
 - **Deep leftover cleanup engine:** removes matching app caches, preferences (`Preferences`, `ByHost`), Application Support, Containers, Group Containers, Application Scripts, Saved Application State, logs, crash reports, WebKit/HTTPStorages/Cookies, LaunchAgents, Darwin user temp/cache folders, exact `~/.config` & `~/.cache` entries, and writable `/Library` leftovers (including embedded helper bundle IDs).
 - **Safe by default + 2 removal modes:** moves apps and leftovers to **Trash** by default, with an optional **Delete permanently (skip Trash)** toggle inside Settings (off by default, confirmation required).
 - **System protection:** blocks macOS system apps, critical user folders (Mail, Messages, Keychains, Safari, `.ssh`, `.gnupg`, Documents, Desktop, Downloads), and refuses to remove itself. Detects running apps, cleanly quits them on request, unloads user LaunchAgents, and clears cached `defaults`.
-- **Cozy UX:** drag-and-drop or `Cmd+O`, animated ginger cat mascot, completion sound, Always on Top pin button, 3 live languages (EN/UK/RU), Light & Dark themes, and optional GitHub Releases update checks.
+- **Cozy UX:** drag-and-drop or `Cmd + O`, animated ginger cat mascot, completion sound, Always on Top pin button, 3 live languages (EN/UK/RU), Light & Dark themes, and optional GitHub Releases update checks.
 
 ---
 
