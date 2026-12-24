@@ -6,8 +6,7 @@
 
 ![macOS](https://img.shields.io/badge/macOS-13_Ventura%2B-334155?style=flat-square&logo=apple&logoColor=white)
 ![Universal Binary](https://img.shields.io/badge/Universal_Binary-Apple_Silicon_%7C_Intel-1d4ed8?style=flat-square&logo=apple&logoColor=white)
-![Version](https://img.shields.io/badge/Версия-1.0-475569?style=flat-square)
-![Size](https://img.shields.io/badge/Размер-1.98_MB-0f766e?style=flat-square)
+![Версия](https://img.shields.io/github/v/release/iceumbra-pro/CatCleaner?style=flat-square&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=246be0)
 ![License](https://img.shields.io/badge/Лицензия-Freeware-1f2937?style=flat-square)
 
 [**Скачать CatCleaner-1.0.dmg**](https://github.com/iceumbra-pro/CatCleaner/releases/download/v1.0/CatCleaner-1.0.dmg) | [**Страница на сайте**](https://iceumbra-pro.github.io/catcleaner/) | [**YouTube**](https://www.youtube.com/@iceumbra-pro)
