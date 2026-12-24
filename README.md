@@ -10,7 +10,7 @@
 ![Size](https://img.shields.io/badge/Размер-1.98_MB-0f766e?style=flat-square)
 ![License](https://img.shields.io/badge/Лицензия-Freeware-1f2937?style=flat-square)
 
-[**Скачать CatCleaner-1.0.dmg**](https://github.com/iceumbra-pro/CatCleaner/releases/download/v1.0/CatCleaner-1.0.dmg) | [**Официальный сайт**](https://iceumbra-pro.github.io) | [**YouTube**](https://www.youtube.com/@iceumbra-pro)
+[**Скачать CatCleaner-1.0.dmg**](https://github.com/iceumbra-pro/CatCleaner/releases/download/v1.0/CatCleaner-1.0.dmg) | [**Страница на сайте**](https://iceumbra-pro.github.io/catcleaner/) | [**YouTube**](https://www.youtube.com/@iceumbra-pro)
 
 </div>
 
@@ -46,7 +46,7 @@ CatCleaner работает на **новом нативном движке гл
 - **2 темы оформления:** светлая и тёмная.
 - **Кнопка «Поверх всех окон»** в правом верхнем углу - удобно перетаскивать программы из Finder.
 - **Автопроверка обновлений** через GitHub Releases (можно выключить в настройках).
-- **Universal Binary:** Apple Silicon (M1/M2/M3/M4) и Intel до macOS 26 Tahoe, начиная с macOS 13 Ventura. Вес установщика всего **1.98 МБ**.
+- **Совместимость (Universal Binary):** Apple Silicon (серия M): macOS 13 Ventura - 27 Golden Gate и выше; Intel: macOS 13 Ventura - 26 Tahoe. Вес установщика всего **1.98 МБ**.
 
 ## Установка на macOS
 
@@ -60,7 +60,7 @@ CatCleaner работает на **новом нативном движке гл
 
 ## English Overview - Modern AppCleaner Alternative for macOS
 
-**CatCleaner** is a fast, free, native **macOS app uninstaller** built as a modern **AppCleaner alternative** for macOS 13 Ventura and later (**Universal Binary**: Apple Silicon + Intel up to macOS 26 Tahoe). Built purely with **Swift, SwiftUI, and Cocoa** - zero Electron, zero ads, zero trackers, zero telemetry.
+**CatCleaner** is a fast, free, native **macOS app uninstaller** built as a modern **AppCleaner alternative** (**Universal Binary** - Apple Silicon (M-series): macOS 13 Ventura - 27 Golden Gate and later; Intel: macOS 13 Ventura - 26 Tahoe). Built purely with **Swift, SwiftUI, and Cocoa** - zero Electron, zero ads, zero trackers, zero telemetry.
 
 - **Deep leftover cleanup engine:** removes matching app caches, preferences (`Preferences`, `ByHost`), Application Support, Containers, Group Containers, Application Scripts, Saved Application State, logs, crash reports, WebKit/HTTPStorages/Cookies, LaunchAgents, Darwin user temp/cache folders, exact `~/.config` & `~/.cache` entries, and writable `/Library` leftovers (including embedded helper bundle IDs).
 - **Safe by default + 2 removal modes:** moves apps and leftovers to **Trash** by default, with an optional **Delete permanently (skip Trash)** toggle inside Settings (off by default, confirmation required).
@@ -71,7 +71,7 @@ CatCleaner работает на **новом нативном движке гл
 
 ## Поддержка и обратная связь
 
-- Официальный сайт: [iceumbra-pro.github.io](https://iceumbra-pro.github.io)
+- Страница на сайте: [iceumbra-pro.github.io/catcleaner/](https://iceumbra-pro.github.io/catcleaner/)
 - YouTube (обзоры и обновления): [@iceumbra-pro](https://www.youtube.com/@iceumbra-pro)
 - Почта (обратная связь и PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек)
 - Сообщить об ошибке или предложить идею: [GitHub Issues](https://github.com/iceumbra-pro/CatCleaner/issues)
